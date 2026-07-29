@@ -1,0 +1,11 @@
+[00:00] Maya: Thanks everyone. Our goal is to choose the beta launch date and unblock onboarding.
+[00:18] Liam: User testing was good, but the invitation email still has a broken mobile layout.
+[00:39] Maya: What is the fastest safe way to fix that?
+[00:52] Noor: I can ship the responsive email patch by Friday and ask QA to test three clients.
+[01:14] Liam: The analytics dashboard is ready, and early activation improved by twelve percent.
+[01:37] Maya: We agreed to launch the private beta next Tuesday with fifty customers.
+[01:56] Noor: Action: document the email test matrix before Friday.
+[02:15] Liam: I will prepare the customer invitation list by Monday.
+[02:34] Maya: The remaining risk is support coverage. Who can own the launch-day rotation?
+[02:52] Noor: I will draft a rotation and share it tomorrow.
+[03:08] Maya: Great progress. Decision is to keep the beta gated until activation reaches sixty percent.
